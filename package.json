@@ -1,0 +1,7 @@
+{
+  "name": "vintage-archive-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "可体验的古着品牌展示与后台管理网站",
+  "scripts": { "start": "node server.js" }
+}
